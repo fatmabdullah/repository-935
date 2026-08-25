@@ -6,3 +6,5 @@ read bill
 if bill > 100 then give 20% discount else 
 give 10% 
 end if
+adding coupon system
+for 10 items purchase give 1 OMR coupon
